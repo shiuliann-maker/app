@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Biblioteca de Presentaciones</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<header class="header">
+  <h1>Biblioteca de Presentaciones</h1>
+  <p>Colegio Alexander von Humboldt</p>
+</header>
+
+<main class="container">
+
+<section class="controls">
+  <input id="search" type="search" placeholder="Buscar por título, curso o año...">
+  <select id="filter-year"></select>
+  <select id="filter-type">
+    <option value="all">Todos los tipos</option>
+    <option value="danza">Danza</option>
+    <option value="fonomimica">Fonomímica</option>
+  </select>
+  <button id="clear" class="btn">Limpiar</button>
+</section>
+
+<section id="cards" class="library"></section>
+
+<section class="form-section">
+  <h2>Agregar nueva presentación</h2>
+  <form id="addForm" class="add-form">
+    <label>Título <input name="title" required></label>
+    <label>Año <input name="year" type="number" min="2000" required></label>
+    <label>Curso/Grupo <input name="grade" required></label>
+    <label>Tipo
+      <select name="type" required>
+        <option value="danza">Danza</option>
+        <option value="fonomimica">Fonomímica</option>
+      </select>
+    </label>
+    <label>URL YouTube <input name="url" type="url" required></label>
+    <button class="btn" type="submit">Agregar</button>
+  </form>
+</section>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>

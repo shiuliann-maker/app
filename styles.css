@@ -1,0 +1,83 @@
+
+body{
+  margin:0;
+  font-family: 'Georgia', serif;
+  background:#f2e7d5;
+  color:#3b2f2f;
+}
+
+.header{
+  background:#6d4c41;
+  color:white;
+  text-align:center;
+  padding:20px;
+  box-shadow:0 3px 6px rgba(0,0,0,0.3);
+}
+
+.container{padding:20px;max-width:1200px;margin:auto;}
+
+.controls{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-bottom:20px;
+}
+
+input, select{
+  padding:10px;
+  border-radius:6px;
+  border:1px solid #8d6e63;
+  background:#fff7ee;
+}
+
+.btn{
+  background:#8d6e63;
+  color:white;
+  border:none;
+  padding:10px 15px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.library{
+  display:grid;
+  gap:20px;
+  grid-template-columns:repeat(auto-fill, minmax(260px,1fr));
+}
+
+.book{
+  background:#f8ecda;
+  border:2px solid #d2b48c;
+  padding:15px;
+  border-radius:10px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.2);
+  transition:transform .2s;
+}
+
+.book:hover{transform:scale(1.03);}
+
+.book-title{
+  font-size:1.2rem;
+  font-weight:bold;
+  color:#4e342e;
+}
+
+.thumb{
+  width:100%;
+  border-radius:8px;
+  margin:10px 0;
+}
+
+.add-form{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:10px;
+}
+
+.form-section{
+  margin-top:30px;
+  padding:20px;
+  background:#f7ead8;
+  border-radius:10px;
+  border:1px solid #c8a97e;
+}
